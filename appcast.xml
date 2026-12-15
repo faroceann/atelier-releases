@@ -5,12 +5,12 @@
     <language>en</language>
     <item>
       <title>Atelier 0.1.1</title>
-      <pubDate>Tue, 15 Dec 2026 06:04:50 GMT</pubDate>
+      <pubDate>Tue, 15 Dec 2026 06:14:09 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;p&gt;Custom DMG installer screen&lt;/p&gt;</description>
-      <enclosure url="https://github.com/faroceann/atelier-releases/releases/download/v0.1.1/Atelier-0.1.1.dmg" sparkle:edSignature="R+a7IItFbauVWHcS2uXkv9od6PYRnEHUQL+xZNB7zigudmHHasm2ohg+D61xlCOcdVFGQCbgZ5mtm5Hher46Cw==" length="36410083" type="application/octet-stream" />
+      <enclosure url="https://github.com/faroceann/atelier-releases/releases/download/v0.1.1/Atelier-0.1.1.dmg" sparkle:edSignature="jjHWN9hjivXSZ3UuAB/8X9bML01u10NyxC30ogvJrF50QpBRjbsrdSN2FWSQL7Sjusxty9MsqPig5jhNwDyEBQ==" length="36409702" type="application/octet-stream" />
     </item>
     <item>
       <title>Atelier 0.1.0</title>
