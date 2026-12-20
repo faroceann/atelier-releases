@@ -4,6 +4,15 @@
     <title>Atelier</title>
     <language>en</language>
     <item>
+      <title>Atelier 0.1.4</title>
+      <pubDate>Sun, 20 Dec 2026 23:30:57 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Compact review cards anchored at turn end with checkpoint mode, UI screenshot guidance, iCloud review asset retry backoff, debounced Mac offline status with floating iPhone notice, and smoother voice task settling.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/faroceann/atelier-releases/releases/download/v0.1.4/Atelier-0.1.4.dmg" sparkle:edSignature="h3FHlCiivoHQfxJKnPqcrTBVMOkFxJAXEkp1O6+Ufnbl+bi8TsxIqYITMBq5Nw6wtF2SBr52hEeiFEw2HLJoDg==" length="37759856" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Atelier 0.1.3</title>
       <pubDate>Fri, 18 Dec 2026 18:33:22 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
