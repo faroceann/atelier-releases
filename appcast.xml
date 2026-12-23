@@ -4,6 +4,15 @@
     <title>Atelier</title>
     <language>en</language>
     <item>
+      <title>Atelier 0.1.5</title>
+      <pubDate>Wed, 23 Dec 2026 20:27:28 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Redesigned iPhone Home and project navigation with swipeable photo and video review lightboxes; OpenCode, Pi, and Hermes support with per-task Auto, Full access, and Turbo permission modes; voice call latency, duplex audio, and caption improvements; cascading subtask settlement and harness reliability fixes.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/faroceann/atelier-releases/releases/download/v0.1.5/Atelier-0.1.5.dmg" sparkle:edSignature="rLHbBSf2BEf0ogs1wp+umOIBu6n2XENp72nS7SPGJeO+D3OwlFbh3srxbpdhacqYiig1XtNAfibbIqO+4SQEBQ==" length="39058162" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Atelier 0.1.4</title>
       <pubDate>Sun, 20 Dec 2026 23:30:57 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
